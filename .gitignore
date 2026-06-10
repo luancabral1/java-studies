@@ -1,0 +1,18 @@
+# Compilados Java
+*.class
+out/
+build/
+target/
+
+# IntelliJ IDEA / IDEs
+.idea/
+*.iml
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs e temporários
+*.log
+*.tmp
