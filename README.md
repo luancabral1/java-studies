@@ -1,8 +1,8 @@
 # ☕ Estudos Java
 
-Repositório dedicado aos meus estudos e práticas com a linguagem **Java**.
+Este repositório reúne exercícios que desenvolvi durante meus estudos em Java. 
 
-Aqui reúno exercícios, anotações e pequenos projetos desenvolvidos durante minha evolução como desenvolvedor backend. O objetivo é demonstrar aprendizado contínuo, organização de código e domínio progressivo de fundamentos importantes da linguagem.
+A ideia é manter meu aprendizado organizado e registrar minha evolução nos principais fundamentos da linguagem.
 
 ![Java](https://img.shields.io/badge/Java-17%2B-red?style=for-the-badge&logo=openjdk)
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-blue?style=for-the-badge)
