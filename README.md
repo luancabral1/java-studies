@@ -101,3 +101,7 @@ Este repositório representa minha evolução prática em Java. Alguns exercíci
 
 **Luan Cabral**  
 GitHub: [@luancabral1](https://github.com/luancabral1)
+
+## Licença
+
+Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
